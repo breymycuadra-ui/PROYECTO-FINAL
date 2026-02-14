@@ -1,0 +1,9 @@
+1. Definir Constantes: Establecer el precio base (Q2,000.00) 
+2. Establecer los porcentajes de recargo de 10%, 20% y 30% dependiendo edades, hijos.
+3. Capturar Datos: Solicitar nombre, edad, estado civil y si tiene hijos.
+4. Validar Edad Mínima: Si el usuario es menor de 18 años, no puede cotizar (salida del programa).
+5. Evaluar Edad del Asegurado: Si tiene entre 18 y 24 años: Sumar recargo del 10%. Si tiene entre 25 y 49 años: Sumar recargo del 20%. Si tiene 50 años o más: Sumar recargo del 30%.
+6. Evaluar Cónyuge: Preguntar si es casado. Si "Sí": Pedir edad del cónyuge y aplicar recargos (10%, 20% o  30%) según el mismo criterio de rangos de edad.
+7. Evaluar Hijos: Preguntar si tiene hijos. Si "Sí": Pedir la cantidad y multiplicar esa cantidad por el 20% del precio base.
+8. Cálculo Final: Sumar todos los recargos acumulados al precio base.
+9. Mostrar Resultados: Desplegar el nombre, el total de recargos y el precio final.

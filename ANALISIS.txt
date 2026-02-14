@@ -1,0 +1,7 @@
+El Problema:
+El objetivo es calcular el costo final de una póliza de seguro basado en un precio base en el que se le aplican recargos según el riesgo del cliente. El programa está incompleto y necesita lógica para evaluar el estado civil, la edad del cónyuge y la responsabilidad parental.
+
+Casos considerados para cambiar el valor (Recargos):
+Edad del Asegurado: Se aplican rangos (18-24, 25-49, y 50+ años). Entre mayor edad, mayor es el riesgo y el recargo.
+Edad del Cónyuge: Si el asegurado es casado, se aplica un recargo adicional basado en la edad de la pareja, y se siguen los mismos rangos que el asegurado principal.
+Cantidad de Hijos: Si el asegurado tiene hijos, se aplica un recargo fijo por cada uno de ellos (20% del precio base por cada hijo). 
